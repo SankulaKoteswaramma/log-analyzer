@@ -1,0 +1,4 @@
+ip,total_fails,first_seen,last_seen,users_targeted
+198.51.100.23,39,2026-11-03 11:13:10,2026-11-03 11:17:58,admin;oracle;root;test
+203.0.113.45,30,2026-11-03 09:44:43,2026-11-03 09:48:11,admin;oracle;root;test
+192.0.2.77,17,2026-11-03 10:02:18,2026-11-03 10:04:26,admin;oracle;root;test
