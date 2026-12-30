@@ -17,7 +17,7 @@ python analyzer.py # analyzes it and writes suspicious_ips.csv
 
 ## Sample output
 
-(paste your terminal output here)
+```
 Total events: 236 | Failed logins: 103
 
 Top targeted usernames:
@@ -31,7 +31,17 @@ Suspicious IPs (>= 5 fails in 0:05:00): 3
 192.0.2.77 fails=17 users=admin,oracle,root,test
 
 Report saved to suspicious_ips.csv
+```
+## LLM Explanation
+Uses a local LLM (Llama 3.2 via Ollama) to explain failed login activity in the log.
 
+```
+ollama pull llama3.2
+pip install ollama
+python llm_explain.py auth.log
+```
+
+LLM suggestions can be wrong, so verify them against the logs.
 ## Future improvements
 
 - Support real server log files
